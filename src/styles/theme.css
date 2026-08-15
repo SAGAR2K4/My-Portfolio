@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  /* Colors */
+  --color-background: #050505;
+  --color-surface: #121212;
+
+  --color-primary: #ef4444;
+  --color-primary-dark: #b91c1c;
+
+  --color-text: #ffffff;
+  --color-muted: #a1a1aa;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+
+  /* Container */
+  --container-width: 1280px;
+}
